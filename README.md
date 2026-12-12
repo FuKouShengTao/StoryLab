@@ -39,3 +39,9 @@ python storylab.py
 ### 相关仓库
 
 - **[FKSTao](https://github.com/FuKouShengTao/FKSTao)** — 芙桃固件（ESP32-S3 / WROOM-32E 离线 AI 控制台），调好的参数同步回设备即用。
+
+## 许可
+
+Copyright (c) 2026 FuKouShengTao
+
+StoryLab 依 **GPL-3.0** 授权发布（与芙桃主项目一致）：可自由使用、修改与再分发，再分发须同协议并保留版权声明；没有任何担保。完整条款见 [LICENSE](LICENSE)。
